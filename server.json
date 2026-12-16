@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.leeoxi82/artifactory",
+  "title": "Artifactory",
+  "description": "Publish pages, docs, prototypes and decks from your agent to private links, and get reviews back.",
+  "version": "2612.16.92",
+  "websiteUrl": "https://artifactory.uk",
+  "repository": {
+    "url": "https://github.com/leeoxi82/artifactory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://artifactory.uk/mcp"
+    }
+  ]
+}
